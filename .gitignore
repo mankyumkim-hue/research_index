@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+compare_index_state.json
+*.csv
+*.parquet
+*.log
+.env
+.env.*
+
